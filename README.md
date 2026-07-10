@@ -1,0 +1,1 @@
+This code was used to produce the results for the article 'The effect of physical activity on brain structure and cognitive function in the population-based cohort of LIFE-Adult Study', which was published in eLIFE.
